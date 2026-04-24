@@ -6,7 +6,17 @@ An interactive **Power BI Dashboard** built to analyse the sales performance of 
 
 ## 📸 Dashboard Preview
 
-> Open `MADHAV ECOMMERCE SALES DASHBOARD.pbix` in **Power BI Desktop** to explore the interactive report.
+![Madhav E-Commerce Sales Dashboard](dashboard-preview.png)
+
+### 🔗 View / Open the Dashboard
+
+| Option | Link |
+|---|---|
+| 📂 **View file on GitHub** | [Open Dashboard File](https://github.com/atharvshukla76/Madhav-E-Commerce-Sales-Dashboard/blob/main/MADHAV%20ECOMMERCE%20SALES%20DASHBOARD.pbix) |
+| ⬇️ **Download & open locally** | [Download .pbix](https://github.com/atharvshukla76/Madhav-E-Commerce-Sales-Dashboard/raw/main/MADHAV%20ECOMMERCE%20SALES%20DASHBOARD.pbix) |
+
+> 💡 **Power BI Desktop** (free) is required to open the `.pbix` file locally.  
+> To view it **online without installing anything**, publish the report to [Power BI Service](https://app.powerbi.com) and share the link.
 
 ---
 
@@ -19,6 +29,7 @@ Madhav-E-Commerce-Sales-Dashboard/
 ├── Orders.csv                               # 500 customer orders (Order ID, Date, Customer, State, City)
 ├── Details.csv                              # 1500 order line items (Amount, Profit, Qty, Category, Sub-Category, Payment Mode)
 ├── dark-gradient (1).jpg                    # Background image used in the dashboard
+├── dashboard-preview.png                    # Dashboard screenshot shown in this README
 │
 ├── README.md
 ├── .gitignore
