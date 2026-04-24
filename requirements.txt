@@ -1,0 +1,25 @@
+# ============================================================
+# Madhav E-Commerce Sales Dashboard — Requirements
+# ============================================================
+#
+# PRIMARY TOOL (required)
+# ─────────────────────────────────────────────────────────────
+# Microsoft Power BI Desktop (free)
+#   Download: https://powerbi.microsoft.com/desktop/
+#   Version:  2.0+ recommended
+#   Platform: Windows 10 / Windows Server 2016 or later
+#
+# ============================================================
+# OPTIONAL — Python dependencies
+# (only needed if you run supplementary analysis scripts)
+# ============================================================
+# Install with:  pip install -r requirements.txt
+
+pandas>=2.0.0          # Data wrangling & CSV processing
+numpy>=1.24.0          # Numerical computations
+matplotlib>=3.7.0      # Static visualisations
+seaborn>=0.12.0        # Statistical plots
+plotly>=5.14.0         # Interactive charts
+openpyxl>=3.1.0        # Read/write .xlsx files
+jupyter>=1.0.0         # Notebook environment
+ipykernel>=6.0.0       # Jupyter kernel for VS Code

@@ -1,0 +1,90 @@
+# ─── Power BI ────────────────────────────────────────────────────────────────
+# Power BI auto-generated temp and lock files
+*.pbix.lock
+*.pbit
+
+# Power BI local settings (user-specific paths stored here)
+*.pbids
+
+# ─── Operating System ────────────────────────────────────────────────────────
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+*~
+
+# ─── Python (for any analysis scripts) ──────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ─── Jupyter Notebooks ───────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ─── IDE & Editors ───────────────────────────────────────────────────────────
+# VS Code
+.vscode/
+*.code-workspace
+
+# JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ─── Data & Sensitive Files ──────────────────────────────────────────────────
+# Ignore any local/personal data exports (keep only the tracked CSVs)
+*.xlsx
+*.xls
+!Orders.csv
+!Details.csv
+
+# Environment variables / secrets
+.env
+.env.*
+*.secret
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ─── Temp / Misc ─────────────────────────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
